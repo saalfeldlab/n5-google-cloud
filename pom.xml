@@ -190,6 +190,7 @@
 					<excludes>
 						<exclude>org.janelia.saalfeldlab.n5.googlecloud.backend.**</exclude>
 						<exclude>org.janelia.saalfeldlab.n5.googlecloud.N5GoogleCloudStorageTests.java</exclude>
+						<exclude>org.janelia.saalfeldlab.n5.googlecloud.GoogleCloudHierarchyCacheContractTest.java</exclude>
 					</excludes>
 				</configuration>
 			</plugin>
